@@ -1,0 +1,8 @@
+# For the web interface
+streamlit
+
+# For the Google Gemini LLM
+google-generativeai
+
+# For loading the API key securely from a .env file
+python-dotenv
